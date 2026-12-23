@@ -27,7 +27,7 @@
 
 ## النسخ القديمة
 
-- 0.3.5+8: [صفحة النسخة](https://github.com/emadelrefayy/the-tutor-downloads/releases/tag/v0.3.5-8)
+- 0.3.5+8 — **اتشالت**. استخدم آخر نسخة من اللينك فوق.
 
 ## ملاحظة
 
