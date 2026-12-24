@@ -4,11 +4,14 @@
 
 ## آخر نسخة: 0.3.7+11
 
-**التحميل المباشر:** [the-tutor-0.3.7+11.apk](https://github.com/emadelrefayy/the-tutor-downloads/releases/download/v0.3.7-11/the-tutor-0.3.7%2B11.apk)
+**التحميل المباشر:** [the-tutor-0.3.7-11.apk](https://github.com/emadelrefayy/the-tutor-downloads/releases/download/v0.3.7-11/the-tutor-0.3.7-11.apk)
 
 الحجم: ٦٨.٩ ميجا (72,231,801 بايت) — تشتغل على أي موبايل أندرويد (64-بت و32-بت).
 
 لينك دايم لآخر نسخة: https://github.com/emadelrefayy/the-tutor-downloads/releases/latest
+
+**شكل الاسم:** اسم الملف والتاج بيتكتبوا بالشرطة `-` (زي `v0.3.7-11` و`the-tutor-0.3.7-11.apk`).
+العلامة `+` مالهاش لازمة في أي لينك — اللي هي مكتوبة بالـ`+` بترجع لنفس الملف لو حد لسه معاه اللينك القديم.
 
 ## طريقة التنصيب
 
@@ -34,8 +37,8 @@
 
 ## النسخ القديمة
 
-- 0.3.7+10 — لسه متاحة: [the-tutor-0.3.7+10.apk](https://github.com/emadelrefayy/the-tutor-downloads/releases/download/v0.3.7-10/the-tutor-0.3.7%2B10.apk) (72,231,801 بايت).
-- 0.3.6+9 — لسه متاحة: [the-tutor-0.3.6+9.apk](https://github.com/emadelrefayy/the-tutor-downloads/releases/download/v0.3.6-9/the-tutor-0.3.6%2B9.apk) (70,902,101 بايت).
+- 0.3.7+10 — لسه متاحة: [the-tutor-0.3.7-10.apk](https://github.com/emadelrefayy/the-tutor-downloads/releases/download/v0.3.7-10/the-tutor-0.3.7-10.apk) (72,231,801 بايت).
+- 0.3.6+9 — لسه متاحة: [the-tutor-0.3.6-9.apk](https://github.com/emadelrefayy/the-tutor-downloads/releases/download/v0.3.6-9/the-tutor-0.3.6-9.apk) (70,902,101 بايت).
 - 0.3.5+8 — **اتشالت**. استخدم آخر نسخة من اللينك فوق.
 
 ## ملاحظة
